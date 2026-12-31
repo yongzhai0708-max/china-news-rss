@@ -4,7 +4,6 @@
 来源（2026-12-31 实测可抓）：
 - 中新网社会/生活/国内：官方 RSS 直接聚合，封面图去文章页补。
 - 澎湃新闻：公开 contentapi（hotNews + editorHandpicked），带 pic。
-- 新京报：首页解析 detail 链接标题与配图，时间取链接内时间戳。
 未选：观察者网/环球网（争议性）、财新（付费墙）、界面（商业财经）。
 """
 import hashlib
@@ -130,43 +129,8 @@ def scrape_thepaper():
     return list(items.values())
 
 
-# ---------- 新京报首页 ----------
-def scrape_bjnews():
-    code, body = fetch("https://www.bjnews.com.cn/")
-    if code != 200:
-        print(f"[新京报] HTTP {code}", file=sys.stderr)
-        return []
-    images = {}
-    for m in re.finditer(
-            r'href="(https?://www\.bjnews\.com\.cn/detail/\d+\.html)"'
-            r'[^>]*>\s*<img src="([^"]+)"', body):
-        images[m.group(1)] = html.unescape(m.group(2)).split("?")[0]
-    items = {}
-    for m in re.finditer(
-            r'href="(https?://www\.bjnews\.com\.cn/detail/(\d+)\.html)"'
-            r'[^>]*>\s*([^<\s][^<]{5,80})</a>', body):
-        url, did, title = m.group(1), m.group(2), clean_title(m.group(3))
-        if url in items or len(title) < 6:
-            continue
-        # detail id 前 13 位是毫秒时间戳
-        try:
-            date = datetime.fromtimestamp(int(did[:13]) / 1000, CST)
-            if not (datetime.now(CST) - timedelta(days=3) <= date
-                    <= datetime.now(CST) + timedelta(hours=1)):
-                date = datetime.now(CST)
-        except Exception:
-            date = datetime.now(CST)
-        item = {"title": title, "link": url, "source": "新京报",
-                "date": date}
-        if url in images:
-            item["image"] = images[url]
-        items[url] = item
-    print(f"[新京报] {len(items)} 条", file=sys.stderr)
-    return list(items.values())
-
-
 def main():
-    all_items = scrape_chinanews() + scrape_thepaper() + scrape_bjnews()
+    all_items = scrape_chinanews() + scrape_thepaper()
 
     seen_links, seen_titles, deduped = set(), set(), []
     for i in sorted(all_items, key=lambda x: x["date"], reverse=True):
@@ -203,7 +167,11 @@ def main():
             except Exception:
                 pass
             tmp.unlink(missing_ok=True)
-        if dest.exists() and dest.stat().st_size > 2000:
+        try:
+            ok = dest.exists() and dest.stat().st_size > 2000
+        except OSError:
+            ok = False
+        if ok:
             i["_img_name"] = name
             i["image"] = REPO_RAW + name
         else:
@@ -222,9 +190,9 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "<channel>",
-        "<title>全国新闻（中新网+澎湃新闻+新京报）</title>",
+        "<title>全国新闻（中新网+澎湃新闻）</title>",
         "<link>https://www.chinanews.com.cn/</link>",
-        "<description>中新网社会/生活/国内、澎湃新闻、新京报合并订阅，"
+        "<description>中新网社会/生活/国内、澎湃新闻合并订阅，"
         "日常向全国新闻。</description>",
         "<language>zh-cn</language>",
         f"<lastBuildDate>{format_datetime(now)}</lastBuildDate>",
