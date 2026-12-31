@@ -1,24 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-<title>全国新闻（中新网+澎湃新闻+新京报）</title>
+<title>全国新闻（中新网+澎湃新闻）</title>
 <link>https://www.chinanews.com.cn/</link>
-<description>中新网社会/生活/国内、澎湃新闻、新京报合并订阅，日常向全国新闻。</description>
+<description>中新网社会/生活/国内、澎湃新闻合并订阅，日常向全国新闻。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:06:24 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:12:37 +0800</lastBuildDate>
+<item>
+<title>[中新网·社会] 2027年元旦假期福建口岸出入境客流预计近8万人次</title>
+<link>https://www.chinanews.com.cn/sh/2026/12-31/10758036.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10758036.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:10:08 +0800</pubDate>
+<source>中新网·社会</source>
+</item>
+<item>
+<title>[中新网·社会] 湖南汨罗：启动“5+1”城市更新项目 涉及76个老旧小区</title>
+<link>https://www.chinanews.com.cn/sh/2026/12-31/10758028.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10758028.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:06:31 +0800</pubDate>
+<source>中新网·社会</source>
+</item>
+<item>
+<title>[中新网·社会] 宁夏开展专项斗争 查处涉黑涉恶腐败和“保护伞”17人</title>
+<link>https://www.chinanews.com.cn/sh/2026/12-31/10758031.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10758031.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:05:53 +0800</pubDate>
+<source>中新网·社会</source>
+</item>
+<item>
+<title>[中新网·社会] 算好稻田“四季账” 湖南安仁多元轮作释放土地增效潜力</title>
+<link>https://www.chinanews.com.cn/sh/2026/12-31/10758023.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10758023.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:04:11 +0800</pubDate>
+<source>中新网·社会</source>
+</item>
+<item>
+<title>[中新网·国内] 国务院决定开展第三次全国污染源普查</title>
+<link>https://www.chinanews.com.cn/gn/2026/12-31/10758047.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/gn/2026/12-31/10758047.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:02:19 +0800</pubDate>
+<source>中新网·国内</source>
+</item>
+<item>
+<title>[中新网·社会] 【外媒瞧一瞧】在上海 “中国游”具象化了</title>
+<link>https://www.chinanews.com.cn/sh/2026/12-31/10758001.shtml</link>
+<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10758001.shtml</guid>
+<pubDate>Thu, 31 Dec 2026 17:02:03 +0800</pubDate>
+<source>中新网·社会</source>
+</item>
 <item>
 <title>[中新网·社会] 百廿金街，一城新颜</title>
 <link>https://www.chinanews.com.cn/sh/2026/12-31/10757980.shtml</link>
 <guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757980.shtml</guid>
 <pubDate>Thu, 31 Dec 2026 17:00:57 +0800</pubDate>
 <source>中新网·社会</source>
-</item>
-<item>
-<title>[新京报] 国务院办公厅印发《关于开展第三次全国污染源普查的通知》</title>
-<link>https://www.bjnews.com.cn/detail/1798707641129253.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798707641129253.html</guid>
-<pubDate>Thu, 31 Dec 2026 17:00:41 +0800</pubDate>
-<source>新京报</source>
 </item>
 <item>
 <title>[中新网·社会] 蓝藻如何改变地球？科普专家带领小学生探索生命演化科学奥秘</title>
@@ -54,13 +89,6 @@
 <guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757959.shtml</guid>
 <pubDate>Thu, 31 Dec 2026 16:56:25 +0800</pubDate>
 <source>中新网·社会</source>
-</item>
-<item>
-<title>[新京报] 李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》</title>
-<link>https://www.bjnews.com.cn/detail/1798707286129248.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798707286129248.html</guid>
-<pubDate>Thu, 31 Dec 2026 16:54:46 +0800</pubDate>
-<source>新京报</source>
 </item>
 <item>
 <title>[中新网·国内] 中国交通建设集团原党委副书记、总经理王海怀被“双开”</title>
@@ -175,20 +203,6 @@
 <source>中新网·国内</source>
 </item>
 <item>
-<title>[新京报] 国航举办企业客户低碳飞行倡议大会</title>
-<link>https://www.bjnews.com.cn/detail/1798705753129229.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798705753129229.html</guid>
-<pubDate>Thu, 31 Dec 2026 16:29:13 +0800</pubDate>
-<source>新京报</source>
-</item>
-<item>
-<title>[新京报] 国足公布28人冬训名单：赵松源入选、王钰栋缺席</title>
-<link>https://www.bjnews.com.cn/detail/1798705704129226.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798705704129226.html</guid>
-<pubDate>Thu, 31 Dec 2026 16:28:24 +0800</pubDate>
-<source>新京报</source>
-</item>
-<item>
 <title>[澎湃新闻] 2026最后一课 | AI过剩时代的文化生产，人仍是万物的尺度</title>
 <link>https://www.thepaper.cn/newsDetail_forward_34823019</link>
 <guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34823019</guid>
@@ -287,13 +301,6 @@
 <enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/1e9073315db0464d.jpg" type="image/jpeg"/>
 <media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/1e9073315db0464d.jpg" medium="image" type="image/jpeg"/>
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/1e9073315db0464d.jpg"/&gt;</description>
-</item>
-<item>
-<title>[新京报] 刚果（布）总统萨苏将访华</title>
-<link>https://www.bjnews.com.cn/detail/1798703257129198.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798703257129198.html</guid>
-<pubDate>Thu, 31 Dec 2026 15:47:37 +0800</pubDate>
-<source>新京报</source>
 </item>
 <item>
 <title>[中新网·国内] 国防部：美方应当立即停止对古巴的军事行动</title>
@@ -483,13 +490,6 @@
 <source>中新网·国内</source>
 </item>
 <item>
-<title>[中新网·社会] 广东出台新政奖励举报破坏陆生野生动物资源行为</title>
-<link>https://www.chinanews.com.cn/sh/2026/12-31/10757917.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757917.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 15:17:43 +0800</pubDate>
-<source>中新网·社会</source>
-</item>
-<item>
 <title>[澎湃新闻] 2027年全国两会召开时间来了</title>
 <link>https://www.thepaper.cn/newsDetail_forward_34824136</link>
 <guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34824136</guid>
@@ -520,53 +520,11 @@
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/74b337adfeabcbdf.jpg"/&gt;</description>
 </item>
 <item>
-<title>[中新网·国内] 国家消防救援人员法2027年1月1日起施行</title>
-<link>https://www.chinanews.com.cn/gn/2026/12-31/10757933.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/gn/2026/12-31/10757933.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 15:11:10 +0800</pubDate>
-<source>中新网·国内</source>
-</item>
-<item>
-<title>[中新网·社会] 聚焦“囤词元”等五大科学热词 中国科技馆推出2027科学文化跨年对谈</title>
-<link>https://www.chinanews.com.cn/sh/2026/12-31/10757870.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757870.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 14:36:52 +0800</pubDate>
-<source>中新网·社会</source>
-</item>
-<item>
-<title>[中新网·社会] 黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时</title>
-<link>https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 14:30:54 +0800</pubDate>
-<source>中新网·社会</source>
-</item>
-<item>
-<title>[中新网·社会] “哈铁”今冬首趟东北民俗主题列车“焕新”启程</title>
-<link>https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 14:28:29 +0800</pubDate>
-<source>中新网·社会</source>
-</item>
-<item>
-<title>[中新网·社会] 京广高铁、京广铁路新增火车票预约购票服务</title>
-<link>https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml</link>
-<guid isPermaLink="true">https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml</guid>
-<pubDate>Thu, 31 Dec 2026 14:28:23 +0800</pubDate>
-<source>中新网·社会</source>
-</item>
-<item>
 <title>[中新网·生活] 止咳祛痰、抗氧化，这颗小酸果竟是“维生素C宝库”！但这些人不适合吃→</title>
 <link>https://www.chinanews.com.cn/life/2026/12-31/10757908.shtml</link>
 <guid isPermaLink="true">https://www.chinanews.com.cn/life/2026/12-31/10757908.shtml</guid>
 <pubDate>Thu, 31 Dec 2026 14:24:59 +0800</pubDate>
 <source>中新网·生活</source>
-</item>
-<item>
-<title>[新京报] 看2027｜康众集团吕霞：AI+医企协同，驱动中医药循证升级</title>
-<link>https://www.bjnews.com.cn/detail/1798694784169007.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798694784169007.html</guid>
-<pubDate>Thu, 31 Dec 2026 13:26:24 +0800</pubDate>
-<source>新京报</source>
 </item>
 <item>
 <title>[中新网·生活] 科学认识沐浴油 理性看待“以油养肤”</title>
@@ -581,16 +539,6 @@
 <guid isPermaLink="true">https://www.chinanews.com.cn/life/2026/12-31/10757789.shtml</guid>
 <pubDate>Thu, 31 Dec 2026 11:09:25 +0800</pubDate>
 <source>中新网·生活</source>
-</item>
-<item>
-<title>[新京报] 看2027｜下一波的机会在哪里？我们问了超200位企业家</title>
-<link>https://www.bjnews.com.cn/detail/1798683255129996.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798683255129996.html</guid>
-<pubDate>Thu, 31 Dec 2026 10:14:15 +0800</pubDate>
-<source>新京报</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e3f794c6ebb948e7.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e3f794c6ebb948e7.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e3f794c6ebb948e7.jpg"/&gt;</description>
 </item>
 <item>
 <title>[澎湃新闻] 被忽视的战场2026｜战争、粮食与天灾，2026年十大人道主义危机</title>
@@ -611,6 +559,16 @@
 <enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/d995c58d25ce5062.jpg" type="image/jpeg"/>
 <media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/d995c58d25ce5062.jpg" medium="image" type="image/jpeg"/>
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/d995c58d25ce5062.jpg"/&gt;</description>
+</item>
+<item>
+<title>[澎湃新闻] 跨年夜“南北两头热”，主题乐园跨年场次预订热度月环比涨超414%</title>
+<link>https://www.thepaper.cn/newsDetail_forward_34816835</link>
+<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34816835</guid>
+<pubDate>Thu, 31 Dec 2026 07:32:31 +0800</pubDate>
+<source>澎湃新闻</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c1d1ab4565d4064c.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c1d1ab4565d4064c.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c1d1ab4565d4064c.jpg"/&gt;</description>
 </item>
 <item>
 <title>[澎湃新闻] 言短意长｜惩戒学生决不能体罚，老教师尤其要丢掉戒尺</title>
@@ -660,23 +618,6 @@
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/67ed7f78d2a4d298.jpg"/&gt;</description>
 </item>
 <item>
-<title>[新京报] 主动ETF蓄力扩容：以透明化创新稳预期、以长期业绩强信心</title>
-<link>https://www.bjnews.com.cn/detail/1798642595129913.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798642595129913.html</guid>
-<pubDate>Wed, 30 Dec 2026 22:56:35 +0800</pubDate>
-<source>新京报</source>
-</item>
-<item>
-<title>[新京报] 景顺长城基金：以专业投顾陪伴引导“长钱长投”，助力资本市场平稳运行</title>
-<link>https://www.bjnews.com.cn/detail/1798642380129910.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798642380129910.html</guid>
-<pubDate>Wed, 30 Dec 2026 22:53:00 +0800</pubDate>
-<source>新京报</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c5a79df7f1bbaab8.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c5a79df7f1bbaab8.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/c5a79df7f1bbaab8.jpg"/&gt;</description>
-</item>
-<item>
 <title>[澎湃新闻] 言短意长｜县委书记的个人喜好，不能变成全县KPI</title>
 <link>https://www.thepaper.cn/newsDetail_forward_34817928</link>
 <guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34817928</guid>
@@ -687,6 +628,16 @@
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/91a2104b633e9b0c.jpg"/&gt;</description>
 </item>
 <item>
+<title>[澎湃新闻] 魏晓奎被查，福建省委：坚决拥护党中央决定</title>
+<link>https://www.thepaper.cn/newsDetail_forward_34818009</link>
+<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34818009</guid>
+<pubDate>Wed, 30 Dec 2026 22:37:01 +0800</pubDate>
+<source>澎湃新闻</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/cdba649634ea3999.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/cdba649634ea3999.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/cdba649634ea3999.jpg"/&gt;</description>
+</item>
+<item>
 <title>[澎湃新闻] 特朗普称与普京就乌克兰问题通电话</title>
 <link>https://www.thepaper.cn/newsDetail_forward_34817972</link>
 <guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34817972</guid>
@@ -695,6 +646,16 @@
 <enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/817bedda953e5042.jpg" type="image/jpeg"/>
 <media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/817bedda953e5042.jpg" medium="image" type="image/jpeg"/>
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/817bedda953e5042.jpg"/&gt;</description>
+</item>
+<item>
+<title>[澎湃新闻] 新年戏曲晚会在京举行，习近平等出席观看</title>
+<link>https://www.thepaper.cn/newsDetail_forward_34817826</link>
+<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34817826</guid>
+<pubDate>Wed, 30 Dec 2026 21:58:14 +0800</pubDate>
+<source>澎湃新闻</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/970bde805400afdc.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/970bde805400afdc.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/970bde805400afdc.jpg"/&gt;</description>
 </item>
 <item>
 <title>[澎湃新闻] 乌兰察布市委网信办：关注到“鸿茅药酒官网无法打开”，呼吁公众抵制非法入侵网站的违法行为</title>
@@ -747,13 +708,6 @@
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/4cf159dab314a708.jpg"/&gt;</description>
 </item>
 <item>
-<title>[新京报] 六大行火速发声 个人消费贷款贴息政策延期后怎么用？</title>
-<link>https://www.bjnews.com.cn/detail/1798630115129678.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798630115129678.html</guid>
-<pubDate>Wed, 30 Dec 2026 19:28:35 +0800</pubDate>
-<source>新京报</source>
-</item>
-<item>
 <title>[澎湃新闻] 澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽</title>
 <link>https://www.thepaper.cn/newsDetail_forward_34808870</link>
 <guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34808870</guid>
@@ -782,56 +736,6 @@
 <enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e5f5fca399ba8c27.jpg" type="image/jpeg"/>
 <media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e5f5fca399ba8c27.jpg" medium="image" type="image/jpeg"/>
 <description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/e5f5fca399ba8c27.jpg"/&gt;</description>
-</item>
-<item>
-<title>[澎湃新闻] 鸿茅药酒在多个电商平台“下架”“售罄”，公司网站已无法打开</title>
-<link>https://www.thepaper.cn/newsDetail_forward_34815715</link>
-<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34815715</guid>
-<pubDate>Wed, 30 Dec 2026 17:10:46 +0800</pubDate>
-<source>澎湃新闻</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/28997c88130da740.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/28997c88130da740.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/28997c88130da740.jpg"/&gt;</description>
-</item>
-<item>
-<title>[澎湃新闻] 大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查</title>
-<link>https://www.thepaper.cn/newsDetail_forward_34815844</link>
-<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34815844</guid>
-<pubDate>Wed, 30 Dec 2026 17:10:16 +0800</pubDate>
-<source>澎湃新闻</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2d89e16a37f1a4a0.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2d89e16a37f1a4a0.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2d89e16a37f1a4a0.jpg"/&gt;</description>
-</item>
-<item>
-<title>[澎湃新闻] 言短意长｜贵阳村民的“自家孩子”吴克群，不是台政客口中的“戏子”</title>
-<link>https://www.thepaper.cn/newsDetail_forward_34815380</link>
-<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34815380</guid>
-<pubDate>Wed, 30 Dec 2026 17:03:52 +0800</pubDate>
-<source>澎湃新闻</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/35d0dcd4afaad0d4.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/35d0dcd4afaad0d4.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/35d0dcd4afaad0d4.jpg"/&gt;</description>
-</item>
-<item>
-<title>[澎湃新闻] 马上评｜“AI暖男”持续围猎中老年女性，该警惕什么</title>
-<link>https://www.thepaper.cn/newsDetail_forward_34813972</link>
-<guid isPermaLink="true">https://www.thepaper.cn/newsDetail_forward_34813972</guid>
-<pubDate>Wed, 30 Dec 2026 16:22:33 +0800</pubDate>
-<source>澎湃新闻</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/218f6f6e0be3939d.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/218f6f6e0be3939d.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/218f6f6e0be3939d.jpg"/&gt;</description>
-</item>
-<item>
-<title>[新京报] 外需换挡，内需接力：2027年中国经济的高质量发展｜新年评论</title>
-<link>https://www.bjnews.com.cn/detail/1798612211129322.html</link>
-<guid isPermaLink="true">https://www.bjnews.com.cn/detail/1798612211129322.html</guid>
-<pubDate>Wed, 30 Dec 2026 14:30:11 +0800</pubDate>
-<source>新京报</source>
-<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2daaa312b4a8cec8.jpg" type="image/jpeg"/>
-<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2daaa312b4a8cec8.jpg" medium="image" type="image/jpeg"/>
-<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/china-news-rss/main/images/2daaa312b4a8cec8.jpg"/&gt;</description>
 </item>
 <item>
 <title>[中新网·生活] “千万别穿珊瑚绒睡衣做饭”， 冲上热搜</title>
