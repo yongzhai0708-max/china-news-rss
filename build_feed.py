@@ -2,7 +2,7 @@
 """抓取全国性媒体新闻，合并生成 RSS 2.0。
 
 来源（2026-12-31 实测可抓）：
-- 中新网社会/生活/国内：官方 RSS 直接聚合，封面图去文章页补。
+- 中新网社会：官方 RSS 直接聚合，封面图去文章页补（国内/生活板块已按用户要求去掉）。
 - 澎湃新闻：公开 contentapi（hotNews + editorHandpicked），带 pic。
 未选：观察者网/环球网（争议性）、财新（付费墙）、界面（商业财经）。
 """
@@ -49,9 +49,7 @@ def clean_title(raw):
 
 # ---------- 中新网官方 RSS ----------
 def scrape_chinanews():
-    feeds = [("中新网·社会", "https://www.chinanews.com.cn/rss/society.xml"),
-             ("中新网·生活", "https://www.chinanews.com.cn/rss/life.xml"),
-             ("中新网·国内", "https://www.chinanews.com.cn/rss/china.xml")]
+    feeds = [("中新网·社会", "https://www.chinanews.com.cn/rss/society.xml")]
     items = []
     for name, url in feeds:
         code, body = fetch(url)
@@ -192,7 +190,7 @@ def main():
         "<channel>",
         "<title>全国新闻（中新网+澎湃新闻）</title>",
         "<link>https://www.chinanews.com.cn/</link>",
-        "<description>中新网社会/生活/国内、澎湃新闻合并订阅，"
+        "<description>中新网社会、澎湃新闻合并订阅，"
         "日常向全国新闻。</description>",
         "<language>zh-cn</language>",
         f"<lastBuildDate>{format_datetime(now)}</lastBuildDate>",
