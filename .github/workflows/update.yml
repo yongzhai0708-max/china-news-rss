@@ -1,7 +1,7 @@
 name: update-rss
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "12,42 * * * *"
   push:
     paths: ["build_feed.py", ".github/workflows/update.yml"]
 permissions:
